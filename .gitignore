@@ -1,0 +1,10 @@
+# Git Ignore
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+*.swp
+
+# Large PDF files (optional - comment out if you want to track them)
+# *.pdf

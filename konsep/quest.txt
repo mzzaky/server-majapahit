@@ -1,0 +1,715 @@
+===============================================================================
+BAGIAN 4: KONSEP MAIN STORY (MAIN QUEST)
+================================================================================
+ 
+Latar waktu: Tahun 1362 M (Saka 1284)
+Pemain berperan sebagai seorang pemuda/pemudi dari desa di pinggiran
+Majapahit yang terpanggil oleh takdir untuk menjadi bagian dari sejarah
+besar Nusantara. Quest mengikuti alur sejarah nyata Majapahit dengan
+penambahan elemen fantasi RPG.
+ 
+================================================================================
+ARC 1: AWAL MULA - PEMUDA DARI TARIK
+================================================================================
+ 
+--------------------------------------------------------------------------------
+QUEST 1.1: Panggilan dari Hutan Tarik
+--------------------------------------------------------------------------------
+ 
+nama_quest: Panggilan dari Hutan Tarik
+reward: diamond 5, exp 100, Kampak Tarik (ITEM_W11)
+command: say Selamat datang di dunia Wilwatikta, pemuda. Takdirmu dimulai di sini.
+ 
+objektif_1: Temui Ki Dukun Taruna di Dusun Pinggiran Trowulan
+objektif_2: Kumpulkan 10 Buah Maja (ITEM_M04) di hutan Tarik
+objektif_3: Bunuh 5 Buta Galak (MONSTER_01) yang menghalangi jalan
+objektif_4: Kembali ke Ki Dukun Taruna
+ 
+--- MODUL CUTSCENE 1.1a ---
+[Lokasi: Dusun pinggiran Trowulan. Pemain spawn di depan rumah bambu sederhana]
+ 
+Ki Dukun Taruna: "Ah, kau sudah bangun rupanya. Kau pingsan di tepi hutan
+    Tarik sejak tiga hari lalu. Tidak ada yang tahu dari mana asalmu."
+ 
+Pemain: "Di mana ini? Apa yang terjadi?"
+ 
+Ki Dukun Taruna: "Ini Dusun Tarik, tanah tandus yang dipenuhi pohon maja
+    pahit. Tahukah kau? Di sinilah dahulu Raden Wijaya, pendiri kerajaan
+    kita yang agung, membuka lahan pertama Majapahit. Dari hutan inilah
+    kota besar yang sekarang berdiri megah itu bermula."
+ 
+Ki Dukun Taruna: "Namun akhir-akhir ini, hutan dipenuhi makhluk-makhluk aneh.
+    Buta Galak berkeliaran di mana-mana. Aku memerlukan buah maja untuk
+    ramuan penyembuh. Bisakah kau membantu? Kumpulkan sepuluh buah maja
+    dan basmi makhluk-makhluk itu."
+ 
+[Pemain pergi ke hutan, mengumpulkan buah dan melawan Buta Galak]
+ 
+--- MODUL CUTSCENE 1.1b ---
+[Lokasi: Kembali ke rumah Ki Dukun Taruna]
+ 
+Ki Dukun Taruna: "Bagus sekali. Kau cukup terampil untuk seorang pemuda desa.
+    Aku merasakan sesuatu yang berbeda darimu. Dengarlah, kerajaan Majapahit
+    memerlukan pemuda-pemudi sepertimu. Kota Trowulan, ibu kota kerajaan,
+    sedang mempersiapkan Pesta Srada yang besar."
+ 
+Ki Dukun Taruna: "Pergilah ke Trowulan. Temui Nyi Pandai Besi Tunjung di
+    bengkel senjata. Katakan aku yang mengirimmu. Ia akan memberimu
+    perlengkapan yang lebih layak."
+ 
+[Quest selesai. Pemain mendapat reward dan peta menuju Trowulan]
+ 
+--------------------------------------------------------------------------------
+QUEST 1.2: Gerbang Wilwatikta
+--------------------------------------------------------------------------------
+ 
+nama_quest: Gerbang Wilwatikta
+reward: diamond 10, exp 200, Golok Bhayangkara (ITEM_W06)
+command: say Kau telah memasuki ibu kota kerajaan terbesar di Nusantara.
+ 
+objektif_1: Perjalanan ke Gapura Wringin Lawang
+objektif_2: Bicara dengan penjaga gapura untuk mendapat izin masuk
+objektif_3: Temui Nyi Pandai Besi Tunjung di Bengkel Senjata
+objektif_4: Bunuh 3 Leak Trowulan (MONSTER_02) yang muncul di malam hari dekat candi terbengkalai
+objektif_5: Kembali ke Nyi Pandai Besi Tunjung
+ 
+--- MODUL CUTSCENE 1.2a ---
+[Lokasi: Gapura Wringin Lawang - gapura bentar setinggi 15,5 meter]
+ 
+Penjaga Gapura: "Berhenti! Siapa kau dan apa urusanmu di Wilwatikta?"
+ 
+Pemain: "Aku datang atas perintah Ki Dukun Taruna. Ia memintaku menemui
+    Nyi Pandai Besi Tunjung."
+ 
+Penjaga Gapura: "Ki Dukun Taruna? Tabib tua itu masih hidup rupanya.
+    Baiklah, kau boleh masuk. Tapi berhati-hatilah saat malam tiba.
+    Akhir-akhir ini, Leak berkeliaran di sekitar candi-candi yang
+    terbengkalai di selatan kota. Candi-candi Buddha itu sudah lama
+    tidak terpelihara. Temboknya tinggi dari bata merah, tapi jalannya
+    tertutup rumput dan lumut..."
+ 
+[Pemain memasuki kota Trowulan - cutscene menunjukkan kemegahan kota]
+ 
+--- MODUL CUTSCENE 1.2b ---
+[Lokasi: Bengkel Senjata, dekat alun-alun]
+ 
+Nyi Pandai Besi Tunjung: "Hmm, Ki Dukun mengirimmu? Ia jarang
+    merekomendasikan orang. Kau pasti istimewa."
+ 
+Nyi Pandai Besi Tunjung: "Aku bisa membuatkanmu senjata, tapi kau harus
+    membuktikan dirimu dulu. Leak-leak berkeliaran di sekitar candi tua
+    di selatan. Mereka muncul karena candi-candi itu terbengkalai -
+    seperti kata pujangga Prapanca, 'laksana perempuan sakit merana,
+    lukisannya lesu pucat.' Basmi tiga Leak dan aku akan membuatkanmu
+    Golok Bhayangkara, senjata pasukan pengawal raja."
+ 
+[Pemain bertempur melawan Leak di malam hari]
+ 
+--- MODUL CUTSCENE 1.2c ---
+[Kembali ke bengkel setelah membasmi Leak]
+ 
+Nyi Pandai Besi Tunjung: "Kau berhasil. Terimalah Golok Bhayangkara ini.
+    Tahukah kau? Dari pasukan bhayangkara inilah Mahapatih Gajah Mada
+    memulai kariernya. Dari seorang bekel bhayangkara, ia naik menjadi
+    patih amangku bumi yang menyatukan seluruh Nusantara."
+ 
+Nyi Pandai Besi Tunjung: "Besok adalah hari besar. Prabu Hayam Wuruk akan
+    mengadakan pertemuan di Manguntur. Pergilah ke sana dan lihat
+    sendiri keagungan kerajaan Majapahit."
+ 
+================================================================================
+ARC 2: DI JANTUNG KERAJAAN
+================================================================================
+ 
+--------------------------------------------------------------------------------
+QUEST 2.1: Rapat di Manguntur
+--------------------------------------------------------------------------------
+ 
+nama_quest: Rapat di Manguntur
+reward: diamond 15, exp 300, Jubah Prapanca (ITEM_A03)
+command: say Kau kini menjadi saksi sejarah kerajaan Majapahit.
+ 
+objektif_1: Pergi ke Balai Witana Manguntur
+objektif_2: Saksikan rapat para pembesar kerajaan
+objektif_3: Bicara dengan Pujangga Prapanca (NPC_15) di Perpustakaan
+objektif_4: Kumpulkan 3 Lontar Pararaton (ITEM_M05) yang hilang di sekitar keraton
+objektif_5: Kembalikan lontar ke Prapanca
+ 
+--- MODUL CUTSCENE 2.1a ---
+[Lokasi: Balai Witana Manguntur - halaman utama keraton yang luas]
+ 
+[Cutscene menunjukkan prabu Hayam Wuruk duduk di balai witana di tengah
+manguntur. Para menteri duduk di panangkilan. Pendeta Siwa dan Buddha
+berkumpul di bagian timur. Paseban teratur rapi di bagian selatan.]
+ 
+Sri Rajasanagara (Hayam Wuruk): "Para menteri dan punggawa yang setia.
+    Tahun ini kita akan menyelenggarakan Pesta Srada untuk memperingati
+    wafatnya Sri Rajapatni, nenek mulia kita, atas perintah ibunda
+    Tribhuwanottunggadewi."
+ 
+Gajah Mada: "Yang Mulia, segala persiapan telah dilakukan. Para pelukis
+    giat menghias takhta. Para pandai sibuk mengetam baki makanan,
+    bokor-bokoran, dan arca. Semua daerah di wilayah Nusantara telah
+    dikirimi undangan."
+ 
+Sri Rajasanagara: "Bagus. Keselamatan seluruh dunia bergantung pada
+    terselenggaranya upacara ini dengan baik. Pastikan tripaksa tegak -
+    kehidupan runtut-rukun antara tiga aliran agama Siwa, Brahma, dan
+    Buddha harus terjaga."
+ 
+[Rapat selesai. Pemain bertemu Prapanca yang duduk di sudut, mencatat]
+ 
+--- MODUL CUTSCENE 2.1b ---
+[Lokasi: Perpustakaan Keraton]
+ 
+Pujangga Prapanca: "Ah, kau pemuda yang baru datang itu? Aku Prapanca,
+    pujangga istana. Aku sedang mengarang kakawin yang menceritakan
+    keagungan raja kita dan kerajaan Majapahit."
+ 
+Pujangga Prapanca: "Tapi aku punya masalah. Beberapa lembaran lontar
+    Pararaton - catatan sejarah para raja - hilang dari perpustakaan.
+    Tanpa catatan itu, aku tidak bisa melengkapi karyaku. Bisakah kau
+    mencarinya di sekitar keraton?"
+ 
+[Pemain mencari lontar di berbagai lokasi dalam keraton]
+ 
+--- MODUL CUTSCENE 2.1c ---
+[Kembali ke Prapanca dengan lontar]
+ 
+Pujangga Prapanca: "Terima kasih banyak! Lontar-lontar ini sangat berharga.
+    Di dalamnya tercatat kisah-kisah penting: bagaimana Ken Arok mendirikan
+    Singasari, bagaimana Raden Wijaya memancal tanah basah ke muka
+    Kebo Mundarang saat dikejar di tengah sawah, dan tentu saja...
+    sumpah agung Gajah Mada."
+ 
+Pujangga Prapanca: "Sebagai terima kasih, terimalah jubahku ini. Dengan
+    jubah ini, kau akan bisa memahami dunia seperti seorang pujangga.
+    Dan dengarlah, aku punya firasat bahwa kau ditakdirkan untuk hal
+    yang lebih besar. Pergilah menemui Mahapatih Gajah Mada. Katakan
+    bahwa Prapanca yang mengirimmu."
+ 
+--------------------------------------------------------------------------------
+QUEST 2.2: Titah Sang Mahapatih
+--------------------------------------------------------------------------------
+ 
+nama_quest: Titah Sang Mahapatih
+reward: diamond 20, exp 500, Busur Brantas (ITEM_W04), Baju Geringsing Merah (ITEM_A04)
+command: say Sumpah Nusantara memanggilmu, ksatria muda.
+ 
+objektif_1: Temui Gajah Mada di Kepatihan (NPC_02)
+objektif_2: Pergi ke Pelabuhan Canggu, temui Nakhoda Jaya Samudra (NPC_23)
+objektif_3: Bunuh 10 Prajurit Tartar (MONSTER_09) di reruntuhan pelabuhan tua
+objektif_4: Kalahkan Bajul Putih (MONSTER_15) di Muara Brantas
+objektif_5: Laporkan kembali ke Gajah Mada
+ 
+--- MODUL CUTSCENE 2.2a ---
+[Lokasi: Kepatihan - rumah Gajah Mada di timur laut benteng keraton]
+ 
+Gajah Mada: "Jadi kau yang direkomendasikan Prapanca? Ia jarang salah
+    menilai orang."
+ 
+Gajah Mada: "Dengarlah, pemuda. Dua puluh enam tahun yang lalu, aku
+    bersumpah di panangkilan di hadapan sang rani dan semua menteri:
+    'Lamun huwus kalah nusantara, insun amukti palapa.' Jika telah berhasil
+    menundukkan Nusantara, baru aku akan beristirahat."
+ 
+Gajah Mada: "Sumpah itu banyak ditertawakan. Kembar mengejekku sambil
+    mencaci maki. Banyak turut mengejek. Jabung Tarewes dan Lembu Peteng
+    tertawa terbahak-bahak. Tapi aku membuktikan kata-kataku dengan
+    perbuatan. Gurun, Seran, Tanjung Pura, Haru, Pahang, Dompo, Bali,
+    Sunda, Palembang, Tumasik - semua telah tunduk."
+ 
+Gajah Mada: "Namun ancaman belum habis. Di reruntuhan pelabuhan tua dekat
+    Ujung Galuh, sisa-sisa tentara Tartar masih berkeliaran. Dan seekor
+    Bajul Putih mengganggu jalur pelayaran di muara Brantas. Pelabuhan
+    itu penting - dari situlah armada kita berlayar ke seluruh Nusantara."
+ 
+Gajah Mada: "Tunjukkan kemampuanmu. Bersihkan ancaman itu, dan aku akan
+    memberikanmu kesempatan untuk mengabdi lebih jauh."
+ 
+--- MODUL CUTSCENE 2.2b ---
+[Lokasi: Pelabuhan Canggu]
+ 
+Nakhoda Jaya Samudra: "Selamat datang di Canggu, ksatria muda! Sungai
+    Brantas ini adalah urat nadi kerajaan. Dari sini, kapal-kapal bisa
+    berlayar ke pelabuhan Surabaya, Gresik, Tuban, dan Pasuruan di
+    pesisir utara. Dari sana, armada kita menjangkau seluruh Nusantara -
+    dari Pasai di ujung barat hingga Maluku di ujung timur."
+ 
+Nakhoda Jaya Samudra: "Tapi masalahnya, sisa-sisa tentara Tartar masih
+    menduduki reruntuhan pelabuhan tua. Mereka dulu membuat pertahanan
+    di Ujung Galuh. Dan di muara, Bajul Putih menguasai perairan.
+    Tidak ada kapal yang berani lewat."
+ 
+[Pemain bertempur melawan Prajurit Tartar dan Bajul Putih]
+ 
+--- MODUL CUTSCENE 2.2c ---
+[Kembali ke Gajah Mada setelah misi]
+ 
+Gajah Mada: "Kau berhasil. Pelabuhan aman, jalur pelayaran terbuka kembali.
+    Ini bukti bahwa kau layak menerima tugas yang lebih besar."
+ 
+Gajah Mada: "Terimalah Busur Brantas dan Baju Geringsing Merah ini.
+    Geringsing merah adalah lambang negara Majapahit. Dahulu Raden Wijaya
+    membagikannya kepada para pengikutnya saat mereka dalam keadaan
+    terdesak. Mereka yang menerimanya bertambah besar semangat juangnya."
+ 
+Gajah Mada: "Mulai sekarang, kau adalah ksatria Majapahit. Bersiaplah
+    untuk tugas berikutnya."
+ 
+================================================================================
+ARC 3: BAYANG-BAYANG MASA LALU
+================================================================================
+ 
+--------------------------------------------------------------------------------
+QUEST 3.1: Mimpi di Candi Simping
+--------------------------------------------------------------------------------
+ 
+nama_quest: Mimpi di Candi Simping
+reward: diamond 20, exp 600, Perisai Saptaprabhu (ITEM_A06)
+command: say Masa lalu kerajaan menyimpan pelajaran berharga.
+ 
+objektif_1: Ikuti Prabu Hayam Wuruk berziarah ke Candi Makam Simping
+objektif_2: Masuk ke dalam candi dan meditasi di altar
+objektif_3: [Flashback] Saksikan pemberontakan Kuti di Badander
+objektif_4: [Flashback] Bantu Gajah Mada muda menyelamatkan Raja Jayanagara
+objektif_5: Bunuh Kuti (NPC_25) dan 8 pengikutnya
+objektif_6: Kembali ke realitas dan laporkan visi ke Prapanca
+ 
+--- MODUL CUTSCENE 3.1a ---
+[Lokasi: Perjalanan ke Candi Makam Simping]
+ 
+Sri Rajasanagara: "Hari ini kita berziarah ke Candi Makam Simping untuk
+    meresmikan pemindahan candi makam leluhur. Ikutlah denganku, ksatria."
+ 
+[Rombongan kerajaan berjalan melewati desa-desa. Pemain melihat kehidupan
+rakyat Majapahit: petani di sawah, pedagang di pasar, pendeta berdoa]
+ 
+--- MODUL CUTSCENE 3.1b ---
+[Lokasi: Dalam Candi Simping. Pemain meditasi dan masuk ke flashback]
+ 
+[Tahun 1319 M. Badander. Pemain tiba-tiba berada di tengah kekacauan.
+Pemberontak Kuti telah menduduki pura Majapahit.]
+ 
+Gajah Mada (muda, sebagai bekel bhayangkara):
+    "Cepat! Raja Jayanagara dalam bahaya! Kuti dan pengikutnya telah
+    menguasai keraton. Aku harus membawa raja ke tempat aman!"
+ 
+[Pemain membantu Gajah Mada muda mengevakuasi Jayanagara ke Badander]
+ 
+Gajah Mada (muda): "Para pangalasan ingin pulang ke Majapahit. Aku harus
+    menguji kesetiaan rakyat. Aku akan bertanya: 'Bukankah kamu sekalian
+    memang ingin mengabdi kepada Kuti?'"
+ 
+[Cutscene: Gajah Mada bertanya kepada warga]
+Warga Majapahit: "Apa katamu? Ia bukanlah tuan kita!"
+ 
+Gajah Mada (muda): "Tahulah sekarang, bahwa para pembesar dan warga kota
+    Majapahit tidak suka kepada Kuti dan masih cinta kepada raja Jayanagara.
+    Mari kita tumpas Kuti bersama!"
+ 
+[Pertempuran melawan Kuti dan pengikutnya]
+ 
+--- MODUL CUTSCENE 3.1c ---
+[Setelah Kuti dikalahkan - masih dalam flashback]
+ 
+Gajah Mada (muda): "Kuti telah dikalahkan. Raja Jayanagara selamat.
+    Kerja sama antara kami para bhayangkara dan mantri amancanagara
+    berhasil menyirnakan pemberontak."
+ 
+[Suara bergema]: "Sejak peristiwa ini, bintang Gajah Mada naik.
+    Ia diangkat menjadi patih Kahuripan sebagai hadiah atas jasanya.
+    Kebijaksanaan tindakannya menunjukkan betapa tegas dan bijaksana
+    seorang pemimpin sejati..."
+ 
+[Pemain kembali ke realitas]
+ 
+--- MODUL CUTSCENE 3.1d ---
+[Kembali ke realitas di Candi Simping]
+ 
+Pujangga Prapanca: "Kau mengalami visi? Itu bukan mimpi biasa. Candi ini
+    menyimpan memori masa lalu kerajaan. Apa yang kau saksikan adalah
+    peristiwa nyata - bagaimana Gajah Mada menyelamatkan kerajaan dari
+    pemberontakan Kuti di tahun Saka 1241."
+ 
+Pujangga Prapanca: "Visi itu diberikan kepadamu karena suatu alasan.
+    Kerajaan kita sedang menghadapi ancaman baru. Terimalah Perisai
+    Saptaprabhu ini - lambang dewan penasehat agung kerajaan. Kau
+    membutuhkannya untuk apa yang akan datang."
+ 
+--------------------------------------------------------------------------------
+QUEST 3.2: Fitnah dari Kegelapan
+--------------------------------------------------------------------------------
+ 
+nama_quest: Fitnah dari Kegelapan
+reward: diamond 25, exp 800, Keris Nagasasra (ITEM_W01)
+command: say Fitnah dan adu domba adalah senjata paling berbahaya.
+ 
+objektif_1: Selidiki laporan tentang munculnya Roh Pemberontak (MONSTER_11) di Lumajang
+objektif_2: Perjalanan ke daerah Lumajang, Pajarakan, dan Ganding
+objektif_3: Bunuh 12 Roh Pemberontak (MONSTER_11) di tiga lokasi berbeda
+objektif_4: [Flashback] Saksikan visi Mahapati memfitnah Lembu Sora
+objektif_5: Temukan dan hancurkan Altar Gelap yang membangkitkan roh-roh
+objektif_6: Kalahkan Boss: Roh Mahapati (variasi elite MONSTER_11)
+objektif_7: Kembali dan laporkan ke Gajah Mada
+ 
+--- MODUL CUTSCENE 3.2a ---
+[Lokasi: Kepatihan]
+ 
+Gajah Mada: "Laporan datang dari Lumajang, Pajarakan, dan Ganding.
+    Roh-roh pemberontak berkeliaran di sana. Mereka adalah roh para
+    pejuang Majapahit yang jatuh akibat fitnah Mahapati."
+ 
+Gajah Mada: "Kau harus tahu, pemuda. Pada awal kerajaan ini, seorang
+    bernama Mahapati - yang aslinya mahapatih Dyah Halayuda - menjalankan
+    segala macam fitnah terhadap orang-orang kuat Majapahit. Rangga Lawe,
+    Lembu Sora, Nambi... mereka semua adalah pejuang yang berjasa besar
+    dalam mendirikan kerajaan ini. Tapi satu demi satu jatuh karena fitnah."
+ 
+Gajah Mada: "Mahapati akhirnya mati disiksa. Tapi dendam para roh korbannya
+    masih membara. Pergilah ke sana dan bebaskan mereka."
+ 
+--- MODUL CUTSCENE 3.2b ---
+[Lokasi: Lumajang - saat bertempur melawan Roh Pemberontak, visi muncul]
+ 
+[Flashback: Tahun 1300 M. Mahapati berbicara kepada Jayanagara]
+ 
+Mahapati (Dyah Halayuda): "Yang Mulia, Lembu Sora telah membunuh Kebo
+    Anabrang. Menurut undang-undang pidana Kutara Manawa: barang siapa
+    membunuh, harus dijatuhi hukuman mati."
+ 
+[Suara narator]: "Padahal Sora membunuh Kebo Anabrang untuk menyelamatkan
+    Rangga Lawe. Tapi Mahapati memutar fakta. Ia ingin menyingkirkan Sora,
+    lalu Nambi, agar jalan menuju jabatan patih amangku bumi terbuka.
+    Fitnah dan adu domba adalah senjata paling berbahaya - lebih tajam
+    dari keris mana pun."
+ 
+[Pemain menemukan Altar Gelap yang membangkitkan roh]
+ 
+--- MODUL CUTSCENE 3.2c ---
+[Boss fight: Roh Mahapati - setelah mengalahkan]
+ 
+Roh Mahapati: "Kau... kau pikir ini berakhir? Selama ada ambisi dan
+    kecemburuan, fitnahku akan hidup selamanya..."
+ 
+[Roh Mahapati lenyap. Roh-roh pemberontak akhirnya tenang dan menghilang]
+ 
+Roh Lembu Sora (samar): "Terima kasih, ksatria muda. Akhirnya kami bisa
+    beristirahat. Sampaikan pesan kami kepada Gajah Mada: 'Jaga kerajaan
+    ini dengan kebenaran, bukan fitnah.'"
+ 
+[Pemain menemukan Keris Nagasasra di reruntuhan altar]
+ 
+--- MODUL CUTSCENE 3.2d ---
+[Kembali ke Gajah Mada]
+ 
+Gajah Mada: "Roh-roh para pejuang akhirnya tenang. Kau telah melakukan
+    kebaikan besar. Mahapati adalah pelajaran bagi kita semua - bahwa
+    fitnah dan adu domba dapat menghancurkan bahkan kerajaan yang paling
+    kuat sekalipun."
+ 
+Gajah Mada: "Keris Nagasasra yang kau temukan adalah pusaka kuno. Jaga
+    baik-baik. Dan bersiaplah, karena tugas terbesarmu belum dimulai."
+ 
+================================================================================
+ARC 4: PESTA SRADA DAN ANCAMAN BARU
+================================================================================
+ 
+--------------------------------------------------------------------------------
+QUEST 4.1: Persiapan Pesta Srada
+--------------------------------------------------------------------------------
+ 
+nama_quest: Persiapan Pesta Srada
+reward: diamond 20, exp 700, Topeng Gagak Katawang (ITEM_A07), Genta Perunggu Suci (ITEM_M10)
+command: say Pesta Srada adalah penghormatan tertinggi bagi leluhur.
+ 
+objektif_1: Temui Empu Singa (NPC_24) di Ruang Arsip untuk mendapat daftar persiapan
+objektif_2: Kumpulkan 5 Cendana Simping (ITEM_M07) untuk dupa upacara
+objektif_3: Bantu para pandai membuat bokor emas: kumpulkan 3 Emas Segaran (ITEM_M02)
+objektif_4: Amankan jalur upacara dari Ular Naga Puspa (MONSTER_08) - bunuh 6 ekor
+objektif_5: Temui Hyang Bhrahmaraja (NPC_16) dan Rengkannadi (NPC_17) di kuil masing-masing
+objektif_6: Hadiri Pesta Srada di Manguntur
+ 
+--- MODUL CUTSCENE 4.1a ---
+[Lokasi: Ruang Arsip Keraton]
+ 
+Empu Singa: "Ksatria, pesta Srada akan diselenggarakan bulan Badra ini.
+    Ini adalah upacara besar untuk memperingati wafatnya Sri Rajapatni,
+    diperintahkan oleh rani Tribhuwanottunggadewi dan dilaksanakan
+    oleh prabu Hayam Wuruk."
+ 
+Empu Singa: "Selaku patih amangku bumi, Gajah Mada telah menyampaikan
+    pesan kepada para menteri dan punggawa untuk turut menyumbang.
+    Tapi masih banyak yang perlu disiapkan. Ini daftar yang kuperlu..."
+ 
+--- MODUL CUTSCENE 4.1b ---
+[Lokasi: Kuil Siwa]
+ 
+Hyang Bhrahmaraja: "Pemuda, pesta Srada ini sangat penting. Pemujaan akan
+    dipimpin oleh pendeta Stapaka dan dibantu empu dari Paruh. Semua
+    pendeta akan berdiri dalam lingkaran untuk menyaksikan pemujaan."
+ 
+Hyang Bhrahmaraja: "Tripaksa harus tegak - Siwa, Brahma, dan Buddha
+    hidup berdampingan dengan damai. Itulah kehendak sri nata."
+ 
+--- MODUL CUTSCENE 4.1c ---
+[Lokasi: Kuil Buddha]
+ 
+Rengkannadi: "Ah, kau datang juga ke kuil kami. Tidak banyak orang yang
+    mengunjungi kami belakangan ini. Candi-candi Buddha banyak yang
+    rusak dan kurang terpelihara. Seperti yang ditulis Prapanca: laksana
+    perempuan sakit merana..."
+ 
+Rengkannadi: "Tapi dalam pesta Srada, semua aliran agama diperlakukan
+    setara. Itulah keagungan Majapahit yang sesungguhnya. Terimalah
+    Genta Perunggu Suci ini. Bunyikannya saat kau menghadapi kegelapan."
+ 
+--- MODUL CUTSCENE 4.1d ---
+[Lokasi: Manguntur - Pesta Srada berlangsung]
+ 
+[Cutscene besar: Balai witana di manguntur dihias sangat indah. Bagian barat
+terhias janur merumbai - tempat duduk para raja. Utara dan timur untuk
+menteri, istri menteri, pujangga, pendeta. Selatan untuk abdi dalem.]
+ 
+Sri Rajasanagara: "Hari ini kita berkumpul untuk menghormati Sri Rajapatni.
+    Semoga upacara ini membawa keselamatan seluruh dunia."
+ 
+[Gajah Mada mempersembahkan arca putri cantik yang berlindung di bawah
+gubahan nagapuspa yang melilit rajasa]
+ 
+Gajah Mada: "Persembahan hamba untuk Sri Rajapatni. Semoga arwahnya
+    tenang di alam para dewa."
+ 
+[Tiba-tiba, gempa bumi mengguncang. Tanah retak. Monster-monster mulai
+muncul dari bawah tanah]
+ 
+Sri Rajasanagara: "Apa yang terjadi?!"
+ 
+Gajah Mada: "Yang Mulia, mundur! Ksatria, lindungi raja!"
+ 
+[Battle sequence: Pemain harus melindungi raja dari gelombang monster]
+ 
+--------------------------------------------------------------------------------
+QUEST 4.2: Ancaman dari Gunung Kelud
+--------------------------------------------------------------------------------
+ 
+nama_quest: Ancaman dari Gunung Kelud
+reward: diamond 30, exp 1000, Tombak Pasopati (ITEM_W02), Zirah Senapati (ITEM_A02)
+command: say Bencana alam mengancam kerajaan. Nusantara memanggilmu.
+ 
+objektif_1: Selidiki sumber gempa bumi - perjalanan ke selatan menuju lereng Gunung Kelud
+objektif_2: Bunuh 8 Lumpur Kelud (MONSTER_14) di sepanjang lereng
+objektif_3: Bunuh 5 Harimau Welirang (MONSTER_10) yang turun dari gunung
+objektif_4: Temukan gua sumber kekacauan di puncak
+objektif_5: Kalahkan Boss: Naga Brantas (MONSTER_03) yang mengamuk di sungai
+objektif_6: Segel retakan di gua dengan Air Suci Kendi Barada (ITEM_M06)
+objektif_7: Kembali ke Gajah Mada
+ 
+--- MODUL CUTSCENE 4.2a ---
+[Lokasi: Kepatihan - darurat]
+ 
+Gajah Mada: "Gempa bumi itu bukan alami. Sesuatu membangkitkan kekuatan
+    gelap dari dalam bumi. Gunung Kelud di selatan Trowulan menunjukkan
+    tanda-tanda akan meletus."
+ 
+Gajah Mada: "Ingatlah, daerah Trowulan terletak di dataran yang luas,
+    dekat aliran Sungai Brantas. Subur, tapi juga rentan bencana banjir
+    dan letusan gunung. Di selatannya terdapat Gunung Wilis dan Kompleks
+    Kelud yang berbahaya."
+ 
+Gajah Mada: "Kau harus ke sana. Cari sumber kekacauan dan hentikan.
+    Empu Barada - roh pendeta legendaris - mungkin bisa membantumu.
+    Cari Air Suci Kendi Barada di Candi Makam Prajnyaparamitapuri di
+    Bajalangu. Candi itu adalah lambang penyatuan Daha dan Janggala."
+ 
+--- MODUL CUTSCENE 4.2b ---
+[Lokasi: Lereng Gunung Kelud - setelah melewati monster]
+ 
+[Pemain menemukan gua besar di lereng gunung. Di dalamnya, retakan
+dimensi memancarkan energi gelap]
+ 
+Roh Empu Barada (aparisi): "Ksatria muda, retakan ini terbuka karena
+    keseimbangan spiritual Nusantara terganggu. Tripaksa - keharmonisan
+    Siwa, Brahma, dan Buddha - mulai goyah. Candi-candi terbengkalai,
+    upacara diabaikan, dan perpecahan mengintai."
+ 
+Roh Empu Barada: "Gunakan Air Suci dari kendiku untuk menyegel retakan.
+    Tapi sebelum itu, kau harus mengalahkan Naga Brantas yang mengamuk
+    akibat energi gelap ini. Ia menjaga jalur air kerajaan, tapi kini
+    ia kehilangan akal."
+ 
+[Boss fight: Naga Brantas]
+ 
+--- MODUL CUTSCENE 4.2c ---
+[Setelah mengalahkan Naga Brantas dan menyegel retakan]
+ 
+Roh Empu Barada: "Retakan tersegel. Tapi ini hanya sementara. Akar
+    masalahnya lebih dalam. Perpecahan dalam keluarga kerajaan akan
+    melemahkan Majapahit dari dalam. Perang Paregreg menanti di masa
+    depan..."
+ 
+Roh Empu Barada: "Terimalah berkah dariku. Tombak Pasopati dan Zirah
+    Senapati ini akan melindungimu dalam pertempuran yang akan datang."
+ 
+--- MODUL CUTSCENE 4.2d ---
+[Kembali ke Gajah Mada]
+ 
+Gajah Mada: "Kau berhasil lagi, ksatria. Retakan tersegel, Naga Brantas
+    telah tenang. Tapi kata-kata Empu Barada menggangguku. Perpecahan
+    dalam keluarga kerajaan..."
+ 
+Gajah Mada: *menghela napas* "Aku sudah tua, ksatria. Aku telah mencurahkan
+    segala tenagaku untuk keluhuran kerajaan Majapahit. Di Bali dan Sadeng,
+    aku berhasil memusnahkan musuh. Tapi aku tahu, akhir dari perjalananku
+    sudah dekat."
+ 
+Gajah Mada: "Sebelum waktuku tiba, ada satu tugas terakhir yang harus
+    kubebankan kepadamu..."
+ 
+================================================================================
+ARC 5: SUMPAH NUSANTARA - QUEST AKHIR
+================================================================================
+ 
+--------------------------------------------------------------------------------
+QUEST 5.1: Pelayaran Nusantara
+--------------------------------------------------------------------------------
+ 
+nama_quest: Pelayaran Nusantara
+reward: diamond 40, exp 1500, Cakra Wijaya (ITEM_W05), Trisula Kertanagara (ITEM_W10)
+command: say Nusantara menanti. Sumpah Palapa harus digenapi.
+ 
+objektif_1: Temui Nakhoda Jaya Samudra (NPC_23) di Pelabuhan Ujung Galuh
+objektif_2: Berlayar ke Pulau Bali - kalahkan Garuda Hitam (MONSTER_05) yang menjaga pantai
+objektif_3: Berlayar ke Dompo - kalahkan 10 Bhuta Kala (MONSTER_04)
+objektif_4: Berlayar ke Palembang - negosiasi dengan NPC Sriwijaya
+objektif_5: Berlayar ke Tumasik - kalahkan Bajul Putih (MONSTER_15) versi laut
+objektif_6: Kumpulkan 4 Artefak Nusantara dari setiap lokasi
+objektif_7: Kembali ke Majapahit
+ 
+--- MODUL CUTSCENE 5.1a ---
+[Lokasi: Pelabuhan Ujung Galuh]
+ 
+Nakhoda Jaya Samudra: "Ksatria! Mahapatih Gajah Mada memerintahkan aku
+    untuk membawamu berlayar ke empat penjuru Nusantara. Kita akan
+    mengunjungi negeri-negeri yang telah ditundukkan dalam sumpah Palapa."
+ 
+Nakhoda Jaya Samudra: "Dari sini kita berlayar ke Bali di timur, lalu
+    ke Dompo di Sumbawa, kemudian ke Palembang bekas Sriwijaya, dan
+    terakhir ke Tumasik di ujung Semenanjung Melayu. Wilayah Majapahit
+    sungguh luas - dari Langkasuka, Kelantan, Tringgano di Malaya
+    hingga deretan pulau Maluku, Seram, dan Timor di timur!"
+ 
+[Pemain menaiki kapal dan berlayar - montase pelayaran Nusantara]
+ 
+--- MODUL CUTSCENE 5.1b ---
+[Di setiap pulau, pemain bertempur dan mengumpulkan artefak]
+ 
+[Bali]: Pemain melawan Garuda Hitam di pantai dekat pura Hindu
+[Dompo]: Pemain membasmi Bhuta Kala di reruntuhan benteng
+[Palembang]: Pemain bernegosiasi dengan penguasa lokal dan mendapat artefak
+[Tumasik]: Pemain melawan Bajul Putih laut dan mendapat artefak
+ 
+--- MODUL CUTSCENE 5.1c ---
+[Kembali ke Majapahit dengan 4 artefak]
+ 
+Gajah Mada: "Kau telah menjejakkan kaki di empat penjuru Nusantara.
+    Kau telah melihat sendiri luasnya wilayah yang dipersatukan oleh
+    sumpahku. Dari Gurun di Lombok hingga Tumasik di ujung Malaya."
+ 
+Gajah Mada: "Tapi ada satu ancaman terakhir yang harus kita hadapi
+    bersama. Jatayu Murka telah bangkit di Gunung Penanggungan.
+    Makhluk itu terlahir dari ketidakseimbangan spiritual Nusantara.
+    Hanya dengan menyatukan keempat artefak itu, kau bisa mengalahkannya."
+ 
+--------------------------------------------------------------------------------
+QUEST 5.2: Pertempuran Terakhir - Jatayu Murka
+--------------------------------------------------------------------------------
+ 
+nama_quest: Pertempuran Terakhir - Jatayu Murka
+reward: diamond 64, exp 3000, Mahkota Rajasanagara (ITEM_A01), Gada Gajahmada (ITEM_W07), Gelar "Ksatria Nusantara"
+command: say Keagungan Majapahit bergantung padamu, ksatria.
+ 
+objektif_1: Pergi ke Gunung Penanggungan
+objektif_2: Gabungkan 4 Artefak Nusantara di altar puncak gunung
+objektif_3: Kalahkan gelombang 1: 20 Bhuta Kala (MONSTER_04) + 10 Garuda Hitam (MONSTER_05)
+objektif_4: Kalahkan gelombang 2: 5 Roh Pemberontak Elite (MONSTER_11) + 3 Ular Naga Puspa (MONSTER_08)
+objektif_5: Kalahkan Boss Final: Jatayu Murka (MONSTER_12)
+objektif_6: Kembali ke keraton untuk upacara penganugerahan
+ 
+--- MODUL CUTSCENE 5.2a ---
+[Lokasi: Kaki Gunung Penanggungan]
+ 
+[Pemain menaiki gunung. Di puncak, Jatayu Murka mengepakkan sayap raksasanya,
+menutupi matahari. Langit menjadi gelap.]
+ 
+Roh Empu Barada (aparisi): "Jatayu... burung suci dari kakawin Ramayana
+    yang dikenal masyarakat Jawa Kuno. Ia seharusnya makhluk pelindung,
+    tapi kegelapan telah merasuk jiwanya."
+ 
+Roh Empu Barada: "Satukan keempat artefak Nusantara di altar suci.
+    Kekuatan persatuan Nusantara - itulah senjata terampuhmu.
+    Bukankah itu esensi sumpah Gajah Mada? Persatuan dan kesatuan
+    antara penguasa dan rakyat untuk menuju kemakmuran dan keadilan."
+ 
+[Pemain menyatukan artefak - ledakan cahaya menerangi arena]
+ 
+--- MODUL CUTSCENE 5.2b ---
+[Boss Fight: Jatayu Murka - pertempuran epik multi-fase]
+ 
+[Fase 1: Jatayu terbang dan menyerang dari udara]
+[Fase 2: Jatayu mendarat dan memanggil Garuda Hitam]
+[Fase 3: Jatayu mengamuk - semua serangan menjadi lebih cepat dan kuat]
+ 
+[Saat Jatayu hampir kalah:]
+ 
+Jatayu Murka: *meraung kesakitan*
+ 
+[Cahaya dari artefak yang disatukan menyinari Jatayu. Kegelapan perlahan
+meninggalkan tubuhnya]
+ 
+Jatayu (kembali suci): "Ksatria... kau telah membebaskanku dari kegelapan.
+    Nusantara kembali seimbang. Tripaksa tegak kembali. Siwa, Brahma,
+    Buddha - hidup berdampingan dalam damai."
+ 
+[Jatayu terbang ke langit dan menghilang dalam cahaya keemasan]
+ 
+--- MODUL CUTSCENE 5.2c ---
+[Lokasi: Keraton Wilwatikta - Upacara Penganugerahan]
+ 
+[Balai witana manguntur dihias megah. Semua NPC berkumpul.]
+ 
+Sri Rajasanagara: "Ksatria, kau telah menyelamatkan kerajaan dan seluruh
+    Nusantara dari ancaman kegelapan. Kau telah membuktikan bahwa
+    semangat persatuan yang diperjuangkan Gajah Mada masih hidup."
+ 
+Gajah Mada: "Pemuda, aku bangga padamu. Kau telah melakukan apa yang
+    tidak bisa kulakukan sendiri. Aku yakin bahwa hidup di dunia ini
+    hanya sebentar saja. Oleh karena itu, setiap hari perbuatanku tidak
+    lain dari beramal. Dan kau... kau adalah bukti bahwa amal itu
+    tidak sia-sia."
+ 
+Gajah Mada: "Terimalah Gada Gajahmada ini, ksatria. Sumpahku terukir
+    di batangnya. Jaga sumpah itu. Jaga Nusantara."
+ 
+Sri Rajasanagara: "Mulai hari ini, kau kuanugerahi gelar Ksatria Nusantara.
+    Dan terimalah Mahkota Rajasanagara ini - bukan sebagai lambang
+    kekuasaan, tapi sebagai lambang tanggung jawab untuk melindungi
+    persatuan dan kemakmuran seluruh rakyat."
+ 
+Pujangga Prapanca: "Dan aku, Prapanca, akan mencatat kisahmu dalam
+    kakawinku. Agar generasi mendatang tahu bahwa kejayaan Majapahit
+    bukan hanya milik raja dan patih, tapi milik setiap orang yang
+    berani berjuang untuk kebenaran."
+ 
+[Semua NPC bertepuk tangan. Kembang api menerangi langit malam Majapahit.]
+ 
+Pujangga Prapanca (narasi penutup):
+    "Demikianlah kisah ksatria muda dari Tarik yang menjadi pahlawan
+    Nusantara. Keagungan Majapahit adalah berkat kemampuan dan keberanian
+    setiap orang yang berjuang untuk persatuan. Belajar sejarah masa
+    lampau sangat diperlukan untuk membangun kehidupan di masa yang akan
+    datang. Peristiwa-peristiwa sejarah timbul-tenggelamnya Majapahit
+    dapat diambil hikmahnya untuk membangun dan menjaga kelangsungan
+    negara kita tercinta."
+ 
+    "Tan amukti palapa."

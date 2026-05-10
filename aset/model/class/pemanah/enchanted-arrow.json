@@ -1,0 +1,64 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "majapahit:class/pemanah/enchanted-arrow",
+		"particle": "majapahit:class/pemanah/enchanted-arrow"
+	},
+	"elements": [
+		{
+			"from": [8, -3, 3],
+			"to": [8, 17, 23],
+			"rotation": {"angle": -45, "axis": "z", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"down": {"uv": [0, 0, 0, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-1, 6, 3],
+			"to": [19, 6, 23],
+			"rotation": {"angle": 0, "axis": "z", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 10], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 10], "rotation": 270, "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 10], "rotation": 270, "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 10], "rotation": 270, "texture": "#0"},
+				"up": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [16, 0, 0, 16], "rotation": 270, "texture": "#0"}
+			}
+		},
+		{
+			"from": [10, -5, 3],
+			"to": [10, 15, 23],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 0, 10], "texture": "#0"},
+				"down": {"uv": [0, 0, 0, 10], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [-5.75, 9.75, 16],
+			"scale": [0.89258, 0.89258, 0.89258]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [-5.75, 9.75, 16],
+			"scale": [0.89258, 0.89258, 0.89258]
+		},
+		"head": {
+			"translation": [0, 8, -6.25],
+			"scale": [2, 2, 2]
+		}
+	}
+}

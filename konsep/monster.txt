@@ -1,0 +1,281 @@
+================================================================================
+BAGIAN 3: DAFTAR MONSTER
+================================================================================
+ 
+Semua monster terinspirasi dari mitologi Jawa Kuno, makhluk-makhluk dari
+kakawin, dan unsur supernatural yang terkait dengan kepercayaan masyarakat
+Majapahit yang menganut agama Siwa, Buddha, dan kepercayaan asli Jawa
+yang mempercayai roh-roh penghuni alam semesta.
+ 
+--------------------------------------------------------------------------------
+ 
+MONSTER_01: Buta Galak
+  Tipe        : Raksasa / Melee
+  Level       : 5-10
+  HP          : 120
+  Attack      : 8
+  Defense     : 5
+  Kecepatan   : Lambat
+  Drop        : Tulang Buta (crafting), Kulit Tebal (armor material)
+  Skill Unik  : [Gebrak Tanah] - Memukul tanah menyebabkan damage area
+                3 blok dan stun 1 detik. Cooldown 8 detik.
+  Deskripsi   : Raksasa bodoh yang berkeliaran di hutan-hutan di
+                pinggiran wilayah Majapahit. Dalam kakawin Ramayana yang
+                dikenal masyarakat Jawa Kuno, raksasa-raksasa seperti
+                ini adalah prajurit Kerajaan Lengka milik Rawana.
+ 
+MONSTER_02: Leak Trowulan
+  Tipe        : Hantu / Ranged Magic
+  Level       : 15-20
+  HP          : 80
+  Attack      : 12 (magic)
+  Defense     : 3
+  Kecepatan   : Sedang
+  Drop        : Esensi Gelap, Api Leak (crafting senjata api)
+  Skill Unik  : [Semburan Api Mistis] - Menembakkan bola api yang
+                melacak pemain. Damage 15, jangkauan 20 blok.
+                Cooldown 5 detik.
+  Deskripsi   : Roh jahat yang menghuni reruntuhan kota Majapahit yang
+                telah ditinggalkan. Muncul saat malam hari di sekitar
+                bangunan candi yang terbengkalai. Dipercaya sebagai
+                roh penghuni yang murka karena candi mereka tidak
+                terpelihara.
+ 
+MONSTER_03: Naga Brantas
+  Tipe        : Naga Air / Boss Mini
+  Level       : 25-30
+  HP          : 500
+  Attack      : 18
+  Defense     : 12
+  Kecepatan   : Cepat (di air), Lambat (di darat)
+  Drop        : Sisik Naga (material langka), Mutiara Brantas
+  Skill Unik  : [Pusaran Arus] - Menciptakan pusaran air yang menarik
+                pemain dan memberikan damage 10/detik selama 5 detik.
+                [Semburan Air] - Tembakan air bertekanan tinggi, damage
+                20, knockback 5 blok.
+  Deskripsi   : Naga air yang bersemayam di dasar Sungai Brantas, urat
+                nadi kehidupan Majapahit. Sungai ini dapat dilayari
+                dari pelabuhan di muara hingga mendekati pusat kerajaan
+                di daerah Japanan. Naga ini menjaga jalur air kerajaan
+                dari penyusup.
+ 
+MONSTER_04: Bhuta Kala
+  Tipe        : Iblis / Melee Elite
+  Level       : 20-25
+  HP          : 200
+  Attack      : 14
+  Defense     : 8
+  Kecepatan   : Sedang
+  Drop        : Cakar Bhuta, Jimat Pelindung
+  Skill Unik  : [Kutukan Kala] - Memberikan debuff pengurangan defense
+                -30% selama 10 detik pada pemain yang terkena serangan.
+                [Mengamuk] - Saat HP di bawah 30%, attack meningkat 50%.
+  Deskripsi   : Makhluk iblis penjaga gerbang alam baka dalam kepercayaan
+                Jawa Kuno. Kala adalah makhluk penghukum yang sering
+                dipahat di atas gapura candi sebagai penjaga. Wajahnya
+                menyeramkan dengan taring besar dan mata melotot, persis
+                kepala kala yang ditemukan di sekitar Candi Kedaton.
+ 
+MONSTER_05: Garuda Hitam
+  Tipe        : Terbang / Flying Elite
+  Level       : 30-35
+  HP          : 300
+  Attack      : 16
+  Defense     : 7
+  Kecepatan   : Sangat Cepat
+  Drop        : Bulu Garuda, Cakar Emas
+  Skill Unik  : [Tukikan Maut] - Menukik dari ketinggian dengan kecepatan
+                tinggi, damage 25. Tak bisa dihindari kecuali dengan
+                dodge tepat waktu.
+                [Angin Topan] - Mengepakkan sayap menciptakan hembusan
+                yang mendorong pemain 8 blok. Cooldown 12 detik.
+  Deskripsi   : Garuda yang telah dirasuki kegelapan, melambangkan
+                kekuatan yang menyimpang dari jalan dharma. Dalam
+                relief candi Panataran, Garuda digambarkan sebagai
+                makhluk gagah perkasa yang melawan naga-naga.
+ 
+MONSTER_06: Hantu Bubat
+  Tipe        : Hantu / Undead
+  Level       : 18-22
+  HP          : 100
+  Attack      : 10
+  Defense     : 2 (kebal serangan fisik biasa)
+  Kecepatan   : Lambat
+  Drop        : Ektoplasma Bubat, Permata Duka
+  Skill Unik  : [Tangisan Pitaloka] - Area-of-effect skill yang
+                memberikan debuff sadness: mengurangi damage pemain
+                20% selama 8 detik.
+                [Tembus Dinding] - Dapat melewati blok padat.
+  Deskripsi   : Roh-roh yang menghantui Padang Bubat, tempat terjadinya
+                tragedi Pasunda. Roh putri Sunda dan para pengiringnya
+                yang gugur dalam pertempuran akibat perbedaan pandangan
+                soal status persembahan. Mereka menangis dalam keabadian,
+                seperti duka prabu Hayam Wuruk yang tak pernah sembuh.
+ 
+MONSTER_07: Kebo Siluman
+  Tipe        : Beast / Melee Tank
+  Level       : 12-16
+  HP          : 250
+  Attack      : 10
+  Defense     : 12
+  Kecepatan   : Lambat
+  Drop        : Tanduk Kebo, Kulit Kerbau Tebal
+  Skill Unik  : [Serudukan] - Berlari lurus ke depan sejauh 10 blok,
+                damage 18 + knockback 4 blok pada semua di jalurnya.
+                Cooldown 10 detik.
+  Deskripsi   : Kerbau raksasa yang berubah menjadi siluman setelah
+                terlalu lama hidup di hutan keramat. Namanya mengingatkan
+                pada Kebo Anabrang, perwira gagah yang memiting leher
+                Rangga Lawe sebelum ditikam Lembu Sora, serta Kebo
+                Mundarang yang mengejar Raden Wijaya di tengah sawah.
+ 
+MONSTER_08: Ular Naga Puspa
+  Tipe        : Serpent / Ranged Poison
+  Level       : 22-28
+  HP          : 180
+  Attack      : 11 (+6 racun)
+  Defense     : 6
+  Kecepatan   : Sedang
+  Drop        : Racun Nagapuspa, Sisik Ular Suci
+  Skill Unik  : [Lilit Mematikan] - Mengikat pemain selama 3 detik,
+                memberikan damage racun 5/detik.
+                [Semburan Bisa] - Jarak jauh, meracuni area 3x3 blok
+                selama 5 detik.
+  Deskripsi   : Ular naga yang bersemayam di sekitar candi-candi tua.
+                Dalam pesta Srada, Gajah Mada menyumbangkan arca putri
+                cantik yang berlindung di bawah gubahan nagapuspa yang
+                melilit rajasa. Tanaman nagapuspa dengan bunga merahnya
+                yang menghiasi halaman candi menjadi sarang makhluk ini.
+ 
+MONSTER_09: Prajurit Tartar
+  Tipe        : Humanoid / Melee Ranged
+  Level       : 15-20
+  HP          : 130
+  Attack      : 12
+  Defense     : 8
+  Kecepatan   : Sedang
+  Drop        : Baju Besi Tartar, Panah Mongol, Koin Kubilai
+  Skill Unik  : [Hujan Panah] - Menembakkan 5 panah sekaligus ke area
+                5x5 blok. Damage 6 per panah.
+                [Formasi Perang] - Jika ada 3+ Prajurit Tartar berdekatan,
+                mereka mendapat buff defense +30%.
+  Deskripsi   : Sisa-sisa pasukan Tartar (Mongol) yang dikirim kaisar
+                Kubilai Khan ke Jawa. Mereka terjebak di Nusantara
+                setelah diusir oleh strategi cemerlang Raden Wijaya
+                yang memanfaatkan mereka untuk mengalahkan Jayakatwang
+                lalu menyerang balik. Kini mereka berkeliaran tanpa
+                tujuan sebagai undead warrior.
+ 
+MONSTER_10: Harimau Welirang
+  Tipe        : Beast / Melee Agile
+  Level       : 18-24
+  HP          : 160
+  Attack      : 14
+  Defense     : 5
+  Kecepatan   : Sangat Cepat
+  Drop        : Kulit Harimau, Taring Harimau
+  Skill Unik  : [Terkaman Kilat] - Melompat ke pemain dari jarak 8 blok,
+                damage 20. Tidak bisa diblokir.
+                [Mengendap] - Menjadi tak terlihat selama 5 detik
+                sebelum menyerang. Serangan pertama dari stealth
+                mendapat bonus damage 50%.
+  Deskripsi   : Harimau ganas dari lereng pegunungan Welirang dan
+                Penanggungan di selatan Trowulan. Di daerah pegunungan
+                ini terdapat tempat-tempat pertapaan (mandala) yang
+                dijaga oleh binatang-binatang buas.
+ 
+MONSTER_11: Roh Pemberontak
+  Tipe        : Specter / Undead Elite
+  Level       : 28-33
+  HP          : 280
+  Attack      : 15 (campuran fisik-magic)
+  Defense     : 6 (kebal racun)
+  Kecepatan   : Sedang
+  Drop        : Jiwa Pemberontak, Senjata Berkarat (bisa diperbaiki)
+  Skill Unik  : [Dendam Abadi] - Setiap kali pemain membunuh Roh
+                Pemberontak lain, semua Roh Pemberontak terdekat
+                mendapat buff rage: attack +20% selama 30 detik.
+                [Fitnah Halayuda] - Membuat pemain bingung: kontrol
+                terbalik selama 4 detik.
+  Deskripsi   : Roh para pejuang Majapahit yang jatuh sebagai korban
+                fitnah Mahapati: Rangga Lawe, Lembu Sora, Nambi, dan
+                para pengikut mereka. Mereka yang dulu berjuang membela
+                Raden Wijaya kini terperangkap di alam antara karena
+                kematian mereka yang tidak adil.
+ 
+MONSTER_12: Jatayu Murka
+  Tipe        : Boss / Flying Mythical
+  Level       : 40 (Boss Dungeon)
+  HP          : 2000
+  Attack      : 22
+  Defense     : 14
+  Kecepatan   : Cepat
+  Drop        : Sayap Jatayu (material mistis), Permata Langit
+  Skill Unik  : [Badai Sayap Kemurkaan] - AOE damage 30 dalam radius
+                8 blok + knockback semua pemain. Cooldown 20 detik.
+                [Teriakan Langit] - Memanggil 4 Garuda Hitam sebagai
+                tambahan. Hanya digunakan saat HP di bawah 50%.
+                [Cakar Ilahi] - Serangan tunggal damage 40. Mengabaikan
+                50% armor. Cooldown 15 detik.
+  Deskripsi   : Burung raksasa dari kisah kakawin Ramayana yang dikenal
+                masyarakat Jawa Kuno. Jatayu adalah burung suci yang
+                berusaha menyelamatkan Sinta dari Rawana. Versi yang
+                dimurkai ini muncul dari kekacauan spiritual yang
+                melanda Nusantara akibat runtuhnya keseimbangan tripaksa.
+ 
+MONSTER_13: Jayakatwang
+  Tipe        : Boss Humanoid / Final Dungeon Boss (Flashback)
+  Level       : 35 (Boss Quest)
+  HP          : 1500
+  Attack      : 18
+  Defense     : 12
+  Kecepatan   : Sedang
+  Drop        : Mahkota Daha, Pedang Raja Gelang-Gelang
+  Skill Unik  : [Perintah Raja Kediri] - Memanggil 6 prajurit Kediri
+                sebagai tambahan setiap 30 detik.
+                [Serangan Tiga Jurusan] - Menyerang dari tiga arah
+                sekaligus (referensi serangan tiga pasukan ke Daha),
+                damage 15 per serangan.
+                [Benteng Daha] - Membuat perisai tak tertembus selama
+                5 detik saat HP di bawah 40%. Cooldown 45 detik.
+  Deskripsi   : Raja Jayakatwang dari Kediri yang memberontak terhadap
+                Singasari dan menduduki pura Singasari. Dialahkan oleh
+                koalisi tentara Raden Wijaya, tentara Tartar, dan
+                tentara Madura. Keratonnya dikepung dari tiga jurusan
+                dan akhirnya menyerah.
+ 
+MONSTER_14: Lumpur Kelud
+  Tipe        : Elemental / AOE
+  Level       : 20-26
+  HP          : 220
+  Attack      : 9 (per detik, DOT)
+  Defense     : 15 (kebal senjata tajam)
+  Kecepatan   : Sangat Lambat
+  Drop        : Magma Kelud, Batu Vulkanik
+  Skill Unik  : [Letusan Gunung] - Meledak saat mati, damage 25 dalam
+                radius 5 blok.
+                [Aliran Lahar] - Meninggalkan jejak lahar di tanah yang
+                memberikan damage 3/detik pada pemain yang menginjaknya.
+  Deskripsi   : Makhluk elemental yang terbentuk dari letusan Gunung
+                Kelud. Di selatan wilayah Tarik-Trowulan terdapat
+                Gunung Wilis dan Kompleks Kelud yang berpotensi meletus.
+                Bencana-bencana alam ini berdampak pada kesejahteraan
+                dan kehidupan masyarakat Majapahit.
+ 
+MONSTER_15: Bajul Putih
+  Tipe        : Beast Aquatic / Boss Mini
+  Level       : 25-30
+  HP          : 400
+  Attack      : 16
+  Defense     : 14
+  Kecepatan   : Cepat (di air), Sangat Lambat (di darat)
+  Drop        : Kulit Bajul (armor material), Gigi Bajul
+  Skill Unik  : [Gigitan Maut] - Menggigit dan mengunci pemain selama
+                2 detik, damage 12/detik.
+                [Death Roll] - Setelah menggigit, berputar menyebabkan
+                damage 30 total + disorientasi 3 detik.
+  Deskripsi   : Buaya putih raksasa yang menghuni muara Sungai Brantas
+                di dekat Ujung Galuh. Tempat ini strategis karena
+                dari sini tentara Tartar membangun perkampungan dan
+                pasukan bisa mudik menyusuri sungai sampai ke istana
+                Tumapel. Bajul Putih menjaga perairan ini dengan ganas.

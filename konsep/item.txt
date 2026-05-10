@@ -1,0 +1,374 @@
+================================================================================
+BAGIAN 2: DAFTAR ITEM - SENJATA, ARMOR, DAN MATERIAL RPG
+================================================================================
+ 
+Sistem Rarity:
+  [BIASA]    - Item umum, mudah ditemukan
+  [UNIK]     - Item dengan kualitas di atas rata-rata
+  [SPESIAL]  - Item langka dengan kemampuan tambahan
+  [LANGKA]   - Item sangat jarang, memerlukan quest khusus
+  [TERBATAS] - Item edisi terbatas, hanya dari event tertentu
+  [MISTIS]   - Item legendaris dengan kekuatan supernatural
+ 
+--------------------------------------------------------------------------------
+A. SENJATA
+--------------------------------------------------------------------------------
+ 
+ITEM_W01: Keris Nagasasra
+  Tipe        : Belati / Dagger
+  Rarity      : [MISTIS]
+  Damage      : 12 (+5 damage racun)
+  Durability  : 2500
+  Efek Khusus : Serangan kritis memberikan racun 5 detik. Bonus 20%
+                damage terhadap boss.
+  Lore        : "Keris pusaka bergelombang tujuh belas yang ditempa oleh
+                para empu Singasari pada malam bulan mati. Bilahnya
+                menyerupai naga yang menjulur, memancarkan aura kesakralan.
+                Konon, siapa yang memilikinya akan mendapat perlindungan
+                dari Sang Hyang Siwa sendiri. Keris serupa inilah yang
+                dihunuskan oleh Kebo Rubuh saat keributan di keraton Daha
+                ketika Sagara Winotan dituduh berkhianat."
+ 
+ITEM_W02: Tombak Pasopati
+  Tipe        : Tombak / Spear
+  Rarity      : [MISTIS]
+  Damage      : 14 (+3 damage api)
+  Durability  : 2000
+  Jangkauan   : 4 blok
+  Efek Khusus : Menembus armor 15%. Lemparan akan kembali ke tangan.
+  Lore        : "Tombak sakti yang diilhami oleh senjata dewa dalam
+                kakawin kuno. Batangnya terbuat dari kayu jati pilihan
+                hutan Trowulan yang direndam dalam minyak cendana selama
+                empat puluh hari. Mata tombaknya diukir dengan mantra
+                Pasupati yang dipercaya mampu menghancurkan segala
+                rintangan. Senjata yang layak digenggam oleh senapati
+                agung Nusantara."
+ 
+ITEM_W03: Pedang Kujang Rajasa
+  Tipe        : Pedang / Sword
+  Rarity      : [LANGKA]
+  Damage      : 10 (+2 damage suci)
+  Durability  : 1800
+  Efek Khusus : Bonus 15% damage terhadap undead.
+  Lore        : "Pedang berlambang dinasti Rajasa, Girindrawangsa, yang
+                merupakan keturunan langsung dari Ken Arok alias Sri
+                Ranggah Rajasa Bhattara Sang Amurwwabhumi, pendiri
+                Kerajaan Singasari. Bilahnya ditempa dari besi pilihan
+                dan dihiasi ukiran rajasa lancana, lambang kebesaran
+                yang sama dengan lambang di kereta prabu Hayam Wuruk."
+ 
+ITEM_W04: Busur Brantas
+  Tipe        : Busur / Bow
+  Rarity      : [SPESIAL]
+  Damage      : 8 (per anak panah)
+  Durability  : 1200
+  Jangkauan   : 50 blok
+  Efek Khusus : Anak panah menembus air. Akurasi +10% di dekat sungai.
+  Lore        : "Busur yang ditempa oleh perajin kapal di Lasem, kota
+                pelabuhan yang terkenal sebagai sentra produsen kapal
+                tangguh sejak zaman Majapahit. Kayunya diambil dari pohon
+                yang tumbuh di tepi Sungai Brantas, urat nadi kehidupan
+                kerajaan Majapahit yang menghubungkan pedalaman dengan
+                pelabuhan di pesisir utara Jawa."
+ 
+ITEM_W05: Cakra Wijaya
+  Tipe        : Senjata Lempar / Throwable
+  Rarity      : [LANGKA]
+  Damage      : 9 (+3 damage tebas)
+  Durability  : 1500
+  Efek Khusus : Kembali ke tangan setelah dilempar. Damage area 2 blok.
+  Lore        : "Cakram tempur bergerigi yang terinspirasi dari senjata
+                para ksatria wayang. Diukir dengan motif surya Majapahit
+                yang berputar saat dilemparkan. Raden Wijaya sendiri
+                dikenal sanggup menunjukkan keperwiraan dan keunggulannya
+                dalam menggunakan senjata di medan pertempuran."
+ 
+ITEM_W06: Golok Bhayangkara
+  Tipe        : Golok / Machete
+  Rarity      : [UNIK]
+  Damage      : 7
+  Durability  : 900
+  Efek Khusus : Kecepatan tebas +20%. Bonus damage di hutan.
+  Lore        : "Golok standar pasukan bhayangkara, pengawal pribadi raja
+                Majapahit. Dari pasukan inilah Gajah Mada memulai
+                kariernya sebagai bekel bhayangkara, sebelum kebijaksanaan
+                tindakannya dalam peristiwa Kuti membuat bintangnya naik."
+ 
+ITEM_W07: Gada Gajahmada
+  Tipe        : Gada / Mace
+  Rarity      : [LANGKA]
+  Damage      : 11 (+4 damage tumpul)
+  Durability  : 2200
+  Efek Khusus : Knockback +3. Stun 2 detik pada hit kritis.
+  Lore        : "Gada berat yang menjadi simbol kekuasaan patih amangku
+                bumi. Kepalanya ditempa dari besi hitam dan dihiasi
+                ukiran gajah yang mengamuk. Konon sumpah sang patih
+                terukir di batangnya: 'Lamun huwus kalah nusantara,
+                insun amukti palapa.' Senjata yang memikul beban
+                pemersatu Nusantara."
+ 
+ITEM_W08: Panah Api Dompo
+  Tipe        : Anak Panah / Arrow (set 16)
+  Rarity      : [SPESIAL]
+  Damage      : 6 (+4 damage api)
+  Efek Khusus : Membakar target selama 3 detik.
+  Lore        : "Anak panah berlumur minyak dan api yang digunakan armada
+                Majapahit saat menundukkan Dompo dalam pelaksanaan program
+                politik Nusantara. Empu Nala selalu menjadi senapati
+                tentara dalam peperangan dengan negara-negara lain."
+ 
+ITEM_W09: Belati Tanca
+  Tipe        : Belati Racun / Poison Dagger
+  Rarity      : [UNIK]
+  Damage      : 5 (+7 damage racun)
+  Durability  : 600
+  Efek Khusus : Racun bertahan 8 detik. Damage rendah tapi mematikan
+                secara perlahan.
+  Lore        : "Belati kecil yang tersembunyi dalam lipatan kain, seperti
+                yang digunakan Tanca, tabib istana yang membunuh prabu
+                Jayanagara saat mengoperasinya. Peristiwa kelam ini
+                membuka jalan bagi naiknya Tribhuwanottunggadewi
+                ke tahta Majapahit."
+ 
+ITEM_W10: Trisula Kertanagara
+  Tipe        : Trisula / Trident
+  Rarity      : [LANGKA]
+  Damage      : 10 (+3 damage petir)
+  Durability  : 1600
+  Jangkauan   : 3 blok
+  Efek Khusus : Dapat digunakan di air. Bonus 25% damage saat hujan.
+  Lore        : "Trisula sakral yang melambangkan keagungan raja Kertanagara,
+                raja terakhir Singasari yang dikenal dengan sikap ahangkara
+                dan kebathinannya yang mendalam. Senjata ini menyimpan
+                kekuatan tiga aliran agama: Siwa, Brahma, dan Buddha -
+                tripaksa yang dijunjung tinggi di kerajaan Majapahit."
+ 
+ITEM_W11: Kampak Tarik
+  Tipe        : Kapak / Axe
+  Rarity      : [BIASA]
+  Damage      : 6
+  Durability  : 500
+  Efek Khusus : Bonus damage terhadap kayu dan tanaman.
+  Lore        : "Kapak sederhana dari hutan Tarik, tempat Raden Wijaya
+                membuka lahan pertama untuk mendirikan Majapahit. Kota
+                besar itu bermula dari rumah bambu sederhana berpagar
+                bambu di tanah tandus yang dipenuhi pohon maja pahit."
+ 
+ITEM_W12: Sabit Pajarakan
+  Tipe        : Sabit / Sickle
+  Rarity      : [BIASA]
+  Damage      : 4
+  Durability  : 400
+  Efek Khusus : Panen dua kali lipat dari tanaman.
+  Lore        : "Sabit petani dari daerah Pajarakan, salah satu
+                pertahanan yang diserang dalam peristiwa penumpasan
+                pemberontakan Nambi. Meski sederhana, sabit ini
+                mengingatkan bahwa kekuatan pertanian adalah landasan
+                perekonomian Majapahit."
+ 
+--------------------------------------------------------------------------------
+B. ARMOR (PELINDUNG TUBUH)
+--------------------------------------------------------------------------------
+ 
+ITEM_A01: Mahkota Rajasanagara
+  Tipe        : Helm / Headgear
+  Rarity      : [MISTIS]
+  Defense     : 8
+  Durability  : 3000
+  Efek Khusus : Regenerasi kesehatan +2/detik. Aura kerajaan: semua
+                NPC ally dalam radius 10 blok mendapat buff attack +10%.
+  Lore        : "Mahkota emas berlapis permata yang dikenakan oleh prabu
+                Hayam Wuruk saat duduk di balai witana manguntur. Mahkota
+                ini memancarkan wibawa Sang Hyang Wekasing Suka,
+                raja yang dicintai segenap rakyat tanpa pandang bulu.
+                Dalam catatan Tionghoa, raja Jawa memakai pakaian
+                benang emas dan perhiasan emas yang sangat mewah."
+ 
+ITEM_A02: Zirah Senapati
+  Tipe        : Baju Besi / Chestplate
+  Rarity      : [LANGKA]
+  Defense     : 10
+  Durability  : 2500
+  Efek Khusus : Reduksi damage fisik 15%. Resistensi knockback +2.
+  Lore        : "Baju zirah berat dari kulit dan logam berlapis yang
+                dikenakan oleh para senapati Majapahit saat berperang
+                menaklukkan Nusantara. Setiap lempengannya diukir
+                dengan mantra pelindung oleh para empu istana."
+ 
+ITEM_A03: Jubah Prapanca
+  Tipe        : Jubah / Cape
+  Rarity      : [SPESIAL]
+  Defense     : 4
+  Durability  : 1000
+  Efek Khusus : Kecepatan berjalan +10%. Semua NPC memberikan informasi
+                tambahan saat diajak bicara.
+  Lore        : "Jubah sederhana milik pujangga istana yang mengarang
+                Nagarakretagama. Siapa yang mengenakan jubah ini akan
+                mampu melihat dunia seperti mata seorang pujangga -
+                penuh keindahan, makna, dan kebenaran yang tersembunyi."
+ 
+ITEM_A04: Baju Geringsing Merah
+  Tipe        : Baju / Tunic
+  Rarity      : [LANGKA]
+  Defense     : 7
+  Durability  : 1800
+  Efek Khusus : Resistensi racun 50%. Bonus semangat juang: damage +5%
+                saat HP di bawah 30%.
+  Lore        : "Baju berlambang geringsing merah, dasar lambang negara
+                Majapahit. Saat Raden Wijaya kalah dalam pertempuran
+                melawan Mahisa Mundarang, ia memberi cawet geringsing
+                kepada para pengikutnya. Mereka yang menerimanya
+                bertambah besar semangat juangnya dan percaya akan menang.
+                Pola geringsing lobheng lewih laka menjadi identitas
+                kebanggaan Majapahit."
+ 
+ITEM_A05: Pelindung Kaki Matahun
+  Tipe        : Sepatu / Boots
+  Rarity      : [UNIK]
+  Defense     : 5
+  Durability  : 800
+  Efek Khusus : Kecepatan berlari +15%. Tidak slip di permukaan basah.
+  Lore        : "Pelindung kaki dari kulit kerbau yang disamak dengan
+                teknik khas daerah Matahun. Raja Matahun dan Rani Lasem
+                tinggal di gedung paling ujung berbatasan dengan benteng
+                istana, menjaga perbatasan kerajaan dengan setia."
+ 
+ITEM_A06: Perisai Saptaprabhu
+  Tipe        : Perisai / Shield
+  Rarity      : [LANGKA]
+  Defense     : 9 (saat memblokir)
+  Durability  : 2000
+  Efek Khusus : Memblokir 80% damage depan. Refleksi 10% damage
+                ke penyerang.
+  Lore        : "Perisai besar berlambang tujuh bintang yang melambangkan
+                Bhatara Sapta Prabhu, dewan penasehat agung yang terdiri
+                dari keluarga utama raja. Pada masa Hayam Wuruk, jumlah
+                anggotanya bertambah menjadi sembilan orang sebagai bukti
+                semakin luasnya wilayah kekuasaan Majapahit."
+ 
+ITEM_A07: Topeng Gagak Katawang
+  Tipe        : Topeng / Mask
+  Rarity      : [SPESIAL]
+  Defense     : 3
+  Durability  : 700
+  Efek Khusus : Penyamaran: NPC musuh tidak mengenali pemain selama
+                30 detik. Cooldown 2 menit.
+  Lore        : "Topeng yang digunakan dalam pertunjukan tari topeng,
+                seni yang sangat digemari prabu Hayam Wuruk. Dalam
+                pesta rakyat di lapangan Bubat, sang prabu sendiri
+                turut memainkan peranan Gagak Katawang dengan suara
+                merdu merayu-rayu dan permainan tari yang memukau."
+ 
+ITEM_A08: Sabuk Kutara Manawa
+  Tipe        : Sabuk / Belt
+  Rarity      : [UNIK]
+  Defense     : 3
+  Durability  : 600
+  Efek Khusus : Resistensi efek negatif +20%. Deteksi NPC berbohong.
+  Lore        : "Sabuk berlambang kitab hukum Kutara Manawa, undang-undang
+                yang berlaku di kerajaan Majapahit. Menurut Nagarakretagama,
+                Raja Hayam Wuruk tidak bertindak serampangan tetapi
+                patuh mengikuti undang-undang. Semua keputusan pengadilan
+                diambil membuat puas semua pihak."
+
+--------------------------------------------------------------------------------
+C. MATERIAL & ITEM CRAFTING
+--------------------------------------------------------------------------------
+ 
+ITEM_M01: Batu Bata Majapahit
+  Rarity      : [BIASA]
+  Deskripsi   : Bahan bangunan utama kerajaan Majapahit.
+  Lore        : "Bata merah khas Trowulan yang digunakan untuk membangun
+                candi, gapura, benteng, dan seluruh bangunan kerajaan.
+                Dari Candi Brahu setinggi 26 meter hingga Gapura Wringin
+                Lawang setinggi 15,5 meter, semua dibangun dari bata ini."
+ 
+ITEM_M02: Emas Segaran
+  Rarity      : [LANGKA]
+  Deskripsi   : Logam mulia dari dasar Kolam Segaran.
+  Lore        : "Menurut legenda, raja-raja Majapahit sering mengadakan
+                perjamuan untuk tamu di tepi Kolam Segaran. Peralatan
+                pesta terbuat dari emas dihiasi permata yang sangat indah.
+                Setelah dipakai, peralatan emas itu dibuang ke kolam.
+                Seorang pelaut Portugis bernama Tome Pires melaporkan
+                bahwa 'orang Jawa itu sangat kaya sampai kalung anjing pun
+                dibuat dari emas.'"
+ 
+ITEM_M03: Keramik Naga Tionghoa
+  Rarity      : [SPESIAL]
+  Deskripsi   : Keramik impor dari perdagangan dengan Tiongkok.
+  Lore        : "Fragmen keramik dari Tiongkok, Vietnam, dan bahkan Persia
+                menggambarkan relasi erat Majapahit dengan kerajaan-kerajaan
+                di wilayah tersebut pada abad XIII-XV. Raja-raja Majapahit
+                biasa mengirim utusan kepada kaisar Tiongkok bahkan
+                sampai tahun 1499 M."
+ 
+ITEM_M04: Buah Maja (Wilwa)
+  Rarity      : [UNIK]
+  Deskripsi   : Buah pahit yang menjadi asal nama Majapahit.
+  Efek        : Memulihkan 2 HP, memberikan buff resistensi racun 30 detik.
+  Lore        : "Ketika orang-orang dari Madura datang di tanah tandus
+                Tarik untuk menebangi hutan, mereka mencari buah-buahan.
+                Mereka menemukan banyak pohon berbuah, lalu dipetik dan
+                dimakan. Namun rasanya pahit sekali. Yang tidak suka
+                melepehnya, yang makan menjadi mabuk. Buah itu adalah
+                buah maja atau wilwa. Demikianlah daerah itu dinamakan
+                Wilwatikta - Majapahit."
+ 
+ITEM_M05: Lontar Pararaton
+  Rarity      : [LANGKA]
+  Deskripsi   : Lembaran lontar berisi catatan sejarah.
+  Efek        : Memberikan EXP x2 selama 5 menit saat dibaca.
+  Lore        : "Lembaran dari Kitab Para Ratu, sumber sejarah utama
+                Singasari dan Majapahit. Di dalamnya tercatat dongengan
+                Ken Arok, pemberontakan-pemberontakan, dan sumpah Gajah
+                Mada yang menggemparkan panangkilan."
+ 
+ITEM_M06: Air Suci Kendi Barada
+  Rarity      : [MISTIS]
+  Deskripsi   : Air gaib dari kendi Empu Barada.
+  Efek        : Full heal + menghilangkan semua debuff.
+  Lore        : "Air dari kendi ajaib pendeta Empu Barada yang dahulu
+                digunakan untuk membagi kerajaan Airlangga. Kekuatan
+                gaib yang menyertai mancurnya air kendi itu seolah-olah
+                membuat kedua bagian kerajaan berbatasan dengan laut.
+                Kendinya ditaruh di desa Palungan dan kekuatannya
+                masih terasa hingga kini."
+ 
+ITEM_M07: Cendana Simping
+  Rarity      : [SPESIAL]
+  Deskripsi   : Kayu cendana harum dari area candi makam Simping.
+  Efek        : Bahan crafting senjata tier tinggi.
+  Lore        : "Kayu cendana dari sekitar candi makam Simping, tempat
+                prabu Hayam Wuruk berziarah saat mendengar kabar bahwa
+                patih Gajah Mada sakit keras. Aromanya menenangkan jiwa
+                dan memberkahi senjata yang ditempa dengannya."
+ 
+ITEM_M08: Benang Emas Majapahit
+  Rarity      : [LANGKA]
+  Deskripsi   : Benang emas untuk crafting armor mewah.
+  Lore        : "Dalam berita Tionghoa disebutkan bahwa raja Jawa memakai
+                pakaian yang ditenun dengan benang emas. Kerajaan ini
+                adalah kerajaan agraris maritim yang memiliki wilayah
+                seluruh Nusantara dan kekayaan yang sangat melimpah."
+ 
+ITEM_M09: Batu Umpak Naga
+  Rarity      : [UNIK]
+  Deskripsi   : Batu penyangga tiang bergambar naga.
+  Efek        : Bahan bangunan dekoratif, memberikan buff pertahanan
+                pada bangunan yang menggunakannya.
+  Lore        : "Umpak batu berukuran besar yang menyangga tiang-tiang
+                pendopo dan balai di kompleks keraton Majapahit.
+                Ikon Raja Naga menjadi simbol kekuatan kota Majapahit
+                yang tak tergoyahkan."
+ 
+ITEM_M10: Genta Perunggu Suci
+  Rarity      : [SPESIAL]
+  Deskripsi   : Lonceng upacara dari perunggu.
+  Efek        : Mengusir monster undead dalam radius 15 blok selama
+                10 detik saat dibunyikan.
+  Lore        : "Genta upacara yang ditemukan di sekitar Candi Kedaton
+                dan Sentonorejo. Bunyinya menandakan dimulainya
+                persembahan kepada para dewa. Pada masa Hayam Wuruk,
+                para pendeta Siwa dan Buddha bermusyawarah di bangsal
+                depan keraton dengan diiringi dentang genta ini."

@@ -1,0 +1,339 @@
+================================================================================
+BAGIAN 1: DAFTAR TOKOH NPC (NON-PLAYER CHARACTER)
+================================================================================
+ 
+Semua NPC dirancang berdasarkan tokoh sejarah nyata dari era Majapahit.
+Tanggal lahir dan umur disesuaikan berdasarkan perkiraan historis dari
+sumber Pararaton, Nagarakretagama, dan Kidung.
+ 
+--------------------------------------------------------------------------------
+A. NPC KELUARGA KERAJAAN & PEJABAT TINGGI
+--------------------------------------------------------------------------------
+ 
+NPC_01: Sri Rajasanagara (Hayam Wuruk)
+  Jabatan     : Raja Majapahit ke-4 (Sri Nata)
+  Tahun Lahir : 1334 M (Saka 1256)
+  Umur In-Game: 28 tahun (setting tahun 1362 M)
+  Lokasi NPC  : Balai Witana, Keraton Wilwatikta
+  Sifat       : Bijaksana, pecinta seni, rendah hati, dekat dengan rakyat,
+                fasih bicara, penyayang, gemar tari topeng dan pedalangan.
+                Memiliki paraban "Pager Antimun" di lingkungan wanita,
+                "Janeswara" di lingkungan agama Siwa, dan "Ki Dalang
+                Tirtaraju" dalam pedalangan.
+  Deskripsi   : Raja keempat Majapahit yang membawa kerajaan ke puncak
+                kejayaan. Lahir saat terjadi gempa bumi di Pabanyu Pindah
+                dan letusan Gunung Kampud. Nama kecilnya Raden Tetep,
+                nama abisekanya Sri Rajasanagara atau Sang Hyang Wekasing
+                Suka. Gemar melakukan perjalanan keliling ke daerah-daerah
+                untuk mengetahui kehidupan rakyat dengan mata kepala sendiri.
+ 
+NPC_02: Gajah Mada
+  Jabatan     : Patih Amangku Bumi (Mahapatih)
+  Tahun Lahir : ~1295 M (perkiraan)
+  Umur In-Game: 67 tahun
+  Lokasi NPC  : Kepatihan (Timur Laut Benteng Keraton)
+  Sifat       : Tegas, teguh, tangkas, jujur, pandai, tenang, setia bakti,
+                fasih bicara, ambisius, pantang menyerah, cinta rakyat
+                tanpa pandang bulu, percaya hidup di dunia hanya sebentar.
+  Deskripsi   : Disebut Prapanca sebagai "menteri wira, bijaksana, serta
+                setia bakti kepada raja, tangan kanan maharaja yang
+                melindungi hidup penggerak dunia." Mengucapkan Sumpah
+                Palapa pada tahun 1336 M untuk menyatukan Nusantara.
+                Memulai karier sebagai bekel bhayangkara, naik menjadi
+                patih Kahuripan, lalu patih Daha, sebelum menjadi patih
+                amangku bumi. Wafat tahun 1364 M. Setelah wafatnya,
+                tidak ada seorang pun yang dianggap pantas menggantikannya.
+ 
+NPC_03: Tribhuwanottunggadewi (Bhre Kahuripan)
+  Jabatan     : Ibu Suri / Mantan Raja Majapahit ke-3
+  Tahun Lahir : ~1309 M (perkiraan)
+  Umur In-Game: 53 tahun
+  Lokasi NPC  : Istana Bagian Dalam
+  Sifat       : Tegas, penuh wibawa, bijaksana, protektif terhadap putranya,
+                perintahnya mutlak, penuh perhitungan politik.
+  Deskripsi   : Ratu ketiga Majapahit yang bergelar Tribhuwanottunggadewi
+                Jayawisnuwardhani. Memerintah selama 22 tahun sebelum
+                turun tahta untuk putranya Hayam Wuruk pada 1350 M.
+                Memerintahkan pelaksanaan pesta Srada untuk memperingati
+                wafatnya Sri Rajapatni.
+ 
+NPC_04: Sri Kertawardhana
+  Jabatan     : Ayah Raja / Bhre Singasari
+  Tahun Lahir : ~1305 M (perkiraan)
+  Umur In-Game: 57 tahun
+  Lokasi NPC  : Kediaman Bhre Singasari
+  Sifat       : Tenang, pendiam, mendukung pemerintahan putranya secara
+                diam-diam, bijak dalam urusan keluarga kerajaan.
+  Deskripsi   : Suami Tribhuwanottunggadewi dan ayah Hayam Wuruk.
+                Anggota Bhatara Sapta Prabhu, dewan penasehat agung kerajaan.
+ 
+NPC_05: Dyah Pitaloka Citraresmi
+  Jabatan     : Putri Sunda Galuh
+  Tahun Lahir : ~1340 M (perkiraan)
+  Umur In-Game: 22 tahun
+  Lokasi NPC  : Padang Bubat (hanya muncul dalam quest tertentu)
+  Sifat       : Anggun, setia, berani, rela berkorban, teguh pada
+                kehormatan, romantis namun tragis.
+  Deskripsi   : Putri raja Sunda yang dijodohkan dengan Hayam Wuruk.
+                Perkawinan gagal akibat perbedaan pandangan antara
+                rombongan Sunda dan Gajah Mada soal status persembahan.
+                Tragedi Bubat menjadi luka mendalam bagi Hayam Wuruk.
+ 
+NPC_06: Raden Wijaya (Sri Kertarajasa Jayawardhana)
+  Jabatan     : Pendiri & Raja Pertama Majapahit
+  Tahun Lahir : ~1268 M (perkiraan)
+  Umur In-Game: Muncul sebagai roh/aparisi dalam quest flashback
+  Lokasi NPC  : Candi Makam Simping
+  Sifat       : Ulet, pantang menyerah, berani memimpin di medan perang,
+                setia dalam pengabdian, sanggup menunjukkan keperwiraan,
+                ingat membalas budi baik orang lain, agung jiwanya.
+  Deskripsi   : Pendiri Majapahit dari hutan Tarik. Menantu raja terakhir
+                Singasari, Kertanagara. Mendirikan Majapahit dengan
+                menghancurkan kekuasaan Jayakatwang dan mengusir tentara
+                Tartar. Memberi cawet geringsing kepada para pengikutnya
+                sebagai lambang semangat juang yang kemudian menjadi
+                dasar lambang negara Majapahit: geringsing merah dengan
+                buah maja (wilwa).
+ 
+NPC_07: Prabu Jayanagara (Kala Gemet)
+  Jabatan     : Raja Majapahit ke-2
+  Tahun Lahir : ~1294 M
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Keraton (quest masa lalu)
+  Sifat       : Lemah, kurang tegas, mudah dipengaruhi, sering sakit,
+                kelakuan kurang senonoh menurut sumber Pararaton.
+  Deskripsi   : Raja kedua Majapahit. Nama Kala Gemet adalah sindiran
+                dari pengarang Pararaton yang berarti "orang lemah yang
+                jahat." Wafat tahun 1328 M, dibunuh oleh tabib bernama
+                Tanca saat dioperasi.
+ 
+--------------------------------------------------------------------------------
+B. NPC PEJABAT & PANGLIMA
+--------------------------------------------------------------------------------
+ 
+NPC_08: Empu Nala
+  Jabatan     : Senapati (Panglima Perang)
+  Tahun Lahir : ~1310 M (perkiraan)
+  Umur In-Game: 52 tahun
+  Lokasi NPC  : Barak Prajurit, sayap barat keraton
+  Sifat       : Pemberani, tegas di medan perang, setia pada perintah
+                patih, ahli strategi militer, pendiam namun mematikan.
+  Deskripsi   : Senapati utama yang selalu memimpin tentara dalam
+                peperangan dengan negara lain. Berhasil menundukkan
+                Bali (1343 M) dan Dompo. Dalam piagam Bendasari
+                berpangkat rakrian tumenggung. Setelah Gajah Mada wafat,
+                diangkat menjadi mancanagara dengan pangkat tumenggung.
+ 
+NPC_09: Aria Tadah
+  Jabatan     : Wreddhamantri (Penasihat Senior)
+  Tahun Lahir : ~1280 M (perkiraan)
+  Umur In-Game: 82 tahun
+  Lokasi NPC  : Balai Paseban
+  Sifat       : Tua dan bijaksana, pernah mengasuh Gajah Mada muda,
+                sabar, penuh pengalaman, kadang meremehkan orang muda.
+  Deskripsi   : Mantan patih amangku bumi yang menggantikan Mahapati
+                setelah pemberontakan Kuti. Mengasuh Gajah Mada saat
+                masih muda. Pernah menertawakan sumpah Gajah Mada
+                di panangkilan. Kembar dan Wrak yang ikut mengejek
+                dimusnahkan oleh Gajah Mada.
+ 
+NPC_10: Rangga Lawe
+  Jabatan     : Panglima & Putra Wiraraja
+  Tahun Lahir : ~1270 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Hutan Tarik (quest masa lalu)
+  Sifat       : Grusa-grusu, bicara lantang, ahli siasat, pemberani,
+                lincah menggunakan senjata, jujur, berani mengemukakan
+                pendapat tanpa segan, tekad besar.
+  Deskripsi   : Putra bupati Wiraraja dari Sumenep, Madura. Diberi nama
+                oleh Raden Wijaya karena diberi kuasa (wewenang) untuk
+                memerintah rakyat Madura. Ahli siasat perang yang
+                lincah. Memberontak pada 1295 M dan gugur di medan laga.
+ 
+NPC_11: Lembu Sora (Ken Sora)
+  Jabatan     : Demung / Panglima
+  Tahun Lahir : ~1265 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Benteng Lumajang (quest masa lalu)
+  Sifat       : Setia, pemberi nasihat yang baik, lebih suka tindakan
+                langsung, pemberani, cenderung tidak sabar.
+  Deskripsi   : Dalam pelbagai kesulitan selalu memberikan nasihat baik
+                kepada Raden Wijaya. Diangkat menjadi patih Kediri lalu
+                demung setelah Wiraraja mengundurkan diri. Menikam
+                Kebo Anabrang yang sedang memiting leher Rangga Lawe.
+                Memberontak pada 1300 M akibat fitnah Mahapati. Gugur.
+ 
+NPC_12: Mahapati (Dyah Halayuda)
+  Jabatan     : Patih Amangku Bumi (sebelum Gajah Mada)
+  Tahun Lahir : Tidak diketahui
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Keraton (quest masa lalu)
+  Sifat       : Licik, pemfitnah, pandai mengadu domba, ambisius,
+                gila kedudukan ("maha" = mengusahakan, "pati" = raja),
+                sangat keji dalam menjatuhkan lawan dan kawan.
+  Deskripsi   : Tokoh misterius yang muncul sekonyong-konyong sebagai
+                menteri. Menjalankan segala macam fitnah terhadap
+                orang-orang kuat Majapahit. Menyingkirkan Sora, Nambi,
+                dan banyak pejuang lain demi menjadi patih amangku bumi.
+                Akhirnya mati dibunuh akibat fitnahnya sendiri.
+                Nama aslinya mahapatih Dyah Halayuda (piagam Sidateka).
+ 
+NPC_13: Nambi (Empu Nambi)
+  Jabatan     : Patih Amangku Bumi Pertama
+  Tahun Lahir : ~1260 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Pura Majapahit (quest masa lalu)
+  Sifat       : Setia, kadehan Raden Wijaya, cerdik namun terlalu
+                percaya pada orang lain, putra Pranaraja.
+  Deskripsi   : Patih amangku bumi pertama Majapahit di bawah raja
+                Kertarajasa. Ikut berjuang bersama Raden Wijaya sejak
+                serbuan tentara Kediri ke pura Singasari. Jatuh sebagai
+                korban fitnah Mahapati pada 1316 M.
+ 
+NPC_14: Wiraraja (Arya Adikara)
+  Jabatan     : Bupati Sumenep / Nayapati
+  Tahun Lahir : ~1245 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Sumenep, Madura (quest masa lalu)
+  Sifat       : Cerdik, pandai memberi nasihat, dendam terhadap
+                Kertanagara karena dilorot jabatan, politikus ulung,
+                visioner.
+  Deskripsi   : Dilorot dari kedudukan demung menjadi bupati Sumenep
+                oleh raja Kertanagara. Membantu Raden Wijaya mendirikan
+                Majapahit dengan strategi cemerlang. Memegang politik
+                kenegaraan di Majapahit awal. Wilayah timur kerajaan
+                diserahkan kepadanya sebagai imbalan jasa.
+ 
+--------------------------------------------------------------------------------
+C. NPC PENDETA & CENDEKIAWAN
+--------------------------------------------------------------------------------
+ 
+NPC_15: Pujangga Prapanca
+  Jabatan     : Pujangga Istana / Pembesar Urusan Agama Buddha
+  Tahun Lahir : ~1325 M (perkiraan)
+  Umur In-Game: 37 tahun
+  Lokasi NPC  : Perpustakaan Keraton
+  Sifat       : Intelektual, puitis, menyukai keindahan, kritis secara
+                halus, peduli pada pelestarian candi Buddha, pencatat
+                sejarah yang teliti.
+  Deskripsi   : Pengarang Nagarakretagama (1365 M), karya sastra yang
+                menjadi sumber utama sejarah Majapahit. Hidup sezaman
+                dengan Gajah Mada dan menyaksikan kematiannya.
+                Menggunakan pujasastra sebagai cara halus menyampaikan
+                kritik kepada raja, terutama soal pemeliharaan candi
+                Buddha yang terbengkalai.
+ 
+NPC_16: Hyang Bhrahmaraja
+  Jabatan     : Kepala Pendeta Siwa (Saiwadyaksa)
+  Tahun Lahir : ~1300 M (perkiraan)
+  Umur In-Game: 62 tahun
+  Lokasi NPC  : Kuil Siwa (timur benteng keraton)
+  Sifat       : Agung, mistis, berkharisma, menjaga kemurnian ajaran
+                Siwa, kadang bersaing dengan pendeta Buddha.
+  Deskripsi   : Pemimpin para pendeta Siwa di Majapahit. Tempat
+                tinggalnya di sebelah timur benteng keraton. Agama Siwa
+                adalah agama negara pada masa Hayam Wuruk.
+ 
+NPC_17: Rengkannadi
+  Jabatan     : Kepala Pendeta Buddha (Buddhadyaksa)
+  Tahun Lahir : ~1305 M (perkiraan)
+  Umur In-Game: 57 tahun
+  Lokasi NPC  : Kuil Buddha (selatan benteng keraton)
+  Sifat       : Rendah hati, sabar, prihatin dengan kerusakan candi
+                Buddha, memperjuangkan kesetaraan agama.
+  Deskripsi   : Pemimpin para pendeta Buddha. Tempat tinggalnya di bagian
+                selatan benteng. Agama Buddha diizinkan berkembang
+                di wilayah timur kerajaan: Bali dan Lombok.
+ 
+NPC_18: Empu Barada
+  Jabatan     : Pendeta Legendaris
+  Tahun Lahir : Era Airlangga (~1000 M)
+  Umur In-Game: Muncul sebagai roh/aparisi
+  Lokasi NPC  : Candi Makam Prajnyaparamitapuri, Bajalangu
+  Sifat       : Sakti, berwibawa, penuh misteri, pembagi kerajaan
+                Airlangga menjadi Daha dan Jenggala.
+  Deskripsi   : Pendeta legendaris yang membagi kerajaan Airlangga.
+                Jubahnya tersangkut di pohon asam sehingga tempat itu
+                bernama Kamal Pandak. Kendinya ditaruh di desa Palungan.
+                Muncul sebagai spirit guide dalam quest.
+ 
+--------------------------------------------------------------------------------
+D. NPC PEDAGANG & RAKYAT JELATA
+--------------------------------------------------------------------------------
+ 
+NPC_19: Sagara Winotan
+  Jabatan     : Menteri Daha / Utusan Jayakatwang
+  Tahun Lahir : ~1260 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Daha (quest masa lalu)
+  Sifat       : Mudah tertipu, naif, kurang teliti, namun setia
+                kepada tuannya.
+  Deskripsi   : Utusan raja Jayakatwang yang datang ke Majapahit untuk
+                memata-matai Raden Wijaya. Hanya diterima di Wirasaba
+                dan tidak diberi kesempatan melihat persiapan perang.
+                Dituduh berkhianat karena gagal memberikan laporan benar.
+ 
+NPC_20: Dang Acarya Nadendra
+  Jabatan     : Pedagang & Pengumpul Barang
+  Tahun Lahir : ~1330 M
+  Umur In-Game: 32 tahun
+  Lokasi NPC  : Pasar Canggu (Pelabuhan Brantas)
+  Sifat       : Ramah, suka berdagang, mengetahui banyak informasi dari
+                para pelaut, penuh cerita tentang negeri seberang.
+  Deskripsi   : Pedagang di pelabuhan Canggu yang menjadi titik pertemuan
+                armada laut Majapahit. Menjual material crafting dan
+                memberikan side quest tentang perdagangan Nusantara.
+ 
+NPC_21: Nyi Pandai Besi Tunjung
+  Jabatan     : Pandai Besi / Pengrajin Senjata
+  Tahun Lahir : ~1320 M
+  Umur In-Game: 42 tahun
+  Lokasi NPC  : Bengkel Senjata, dekat alun-alun keraton
+  Sifat       : Tegas, perfeksionis, misterius tentang rahasia tempa
+                senjata, menghormati tradisi empu keris.
+  Deskripsi   : NPC pengrajin yang bisa membuat dan meningkatkan senjata.
+                Mengklaim mewarisi ilmu tempa dari para empu Singasari.
+                Menjual dan meningkatkan senjata pemain.
+ 
+NPC_22: Ki Dukun Taruna
+  Jabatan     : Tabib / Dukun Desa
+  Tahun Lahir : ~1315 M
+  Umur In-Game: 47 tahun
+  Lokasi NPC  : Dusun Pinggiran Trowulan
+  Sifat       : Misterius, suka bicara berbelit, pengetahuan luas
+                tentang tumbuhan obat dan racun, agak eksentrik.
+  Deskripsi   : Tabib desa yang menyediakan ramuan penyembuh dan buff.
+                Memberikan quest sampingan tentang pengumpulan herba.
+ 
+NPC_23: Nakhoda Jaya Samudra
+  Jabatan     : Kapten Kapal Armada Majapahit
+  Tahun Lahir : ~1325 M
+  Umur In-Game: 37 tahun
+  Lokasi NPC  : Pelabuhan Ujung Galuh (Muara Brantas)
+  Sifat       : Pemberani, berpengalaman berlayar, tahu rute-rute
+                pelayaran ke Nusantara, loyal pada kerajaan.
+  Deskripsi   : Kapten kapal yang mengantar pemain ke pulau-pulau
+                Nusantara dalam quest ekspansi. Bercerita tentang
+                pelayaran ke Pasai, Palembang, Tumasik, dan Maluku.
+ 
+NPC_24: Empu Singa
+  Jabatan     : Sekretaris Negara
+  Tahun Lahir : ~1320 M
+  Umur In-Game: 42 tahun
+  Lokasi NPC  : Ruang Arsip Keraton
+  Sifat       : Teliti, formal, rajin mencatat, menyaksikan segala
+                perintah baginda dengan seksama.
+  Deskripsi   : Diangkat setelah Gajah Mada wafat untuk menjadi sekretaris
+                negara. Bertugas menyaksikan segala perintah raja.
+                Memberikan quest administratif dan informasi lore.
+ 
+NPC_25: Kuti
+  Jabatan     : Pemberontak / Mantan Menteri
+  Tahun Lahir : ~1290 M (perkiraan)
+  Umur In-Game: Muncul dalam quest flashback
+  Lokasi NPC  : Badander (quest masa lalu)
+  Sifat       : Ambisius, berani, licik, mengincar tahta, kejam.
+  Deskripsi   : Pemberontak yang berhasil menduduki pura Majapahit
+                dan mengusir raja Jayanagara ke Badander.
+                Dipadamkan oleh strategi cemerlang Gajah Mada yang saat
+                itu masih menjabat sebagai bekel bhayangkara.

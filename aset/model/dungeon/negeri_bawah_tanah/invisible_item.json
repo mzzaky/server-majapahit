@@ -1,0 +1,6 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "majapahit:dungeon/negeri_bawah_tanah/invisible_item"
+    }
+}
